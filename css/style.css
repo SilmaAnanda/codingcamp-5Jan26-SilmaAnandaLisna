@@ -1,0 +1,267 @@
+/* CSS untuk keseluruhan proyek - TEMA PINK MERAH */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #ff6b9d 0%, #c94b7e 50%, #ff3d7f 100%);
+    min-height: 100vh;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 15px 50px rgba(255, 61, 127, 0.3);
+    max-width: 600px;
+    width: 100%;
+    padding: 30px;
+    border: 3px solid #ffb3d9;
+}
+
+h1 {
+    color: #d6336c;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2em;
+    text-shadow: 2px 2px 4px rgba(255, 105, 180, 0.2);
+}
+
+.form-container {
+    background: linear-gradient(135deg, #ffe6f0 0%, #ffd4e5 100%);
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    border: 2px solid #ffb3d9;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #c94b7e;
+    font-weight: 700;
+}
+
+input[type="text"],
+input[type="date"] {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ffb3d9;
+    border-radius: 10px;
+    font-size: 16px;
+    transition: all 0.3s;
+    background: white;
+}
+
+input[type="text"]:focus,
+input[type="date"]:focus {
+    outline: none;
+    border-color: #ff3d7f;
+    box-shadow: 0 0 10px rgba(255, 61, 127, 0.3);
+}
+
+.error-message {
+    color: #ff1744;
+    font-size: 14px;
+    margin-top: 5px;
+    display: none;
+    font-weight: 600;
+}
+
+.error-message.show {
+    display: block;
+}
+
+.btn {
+    background: linear-gradient(135deg, #ff6b9d 0%, #ff3d7f 100%);
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 12px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: all 0.3s;
+    width: 100%;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 5px 15px rgba(255, 61, 127, 0.4);
+}
+
+.btn:hover {
+    background: linear-gradient(135deg, #ff3d7f 0%, #d6336c 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(255, 61, 127, 0.5);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.filter-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    flex: 1;
+    padding: 12px;
+    border: 3px solid #ff6b9d;
+    background: white;
+    color: #ff3d7f;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.filter-btn:hover {
+    background: #ffe6f0;
+    transform: translateY(-2px);
+}
+
+.filter-btn.active {
+    background: linear-gradient(135deg, #ff6b9d 0%, #ff3d7f 100%);
+    color: white;
+    box-shadow: 0 5px 15px rgba(255, 61, 127, 0.4);
+}
+
+.todo-list {
+    list-style: none;
+}
+
+.todo-item {
+    background: linear-gradient(135deg, #fff5f9 0%, #ffe6f0 100%);
+    padding: 18px;
+    margin-bottom: 12px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.3s;
+    border-left: 5px solid #ff6b9d;
+    box-shadow: 0 3px 10px rgba(255, 107, 157, 0.2);
+}
+
+.todo-item:hover {
+    transform: translateX(8px);
+    box-shadow: 0 8px 20px rgba(255, 107, 157, 0.3);
+    border-left-color: #ff3d7f;
+}
+
+.todo-item.completed {
+    opacity: 0.6;
+    border-left-color: #ff69b4;
+    background: linear-gradient(135deg, #f0f0f0 0%, #e8e8e8 100%);
+}
+
+.todo-item.completed .todo-content h3 {
+    text-decoration: line-through;
+}
+
+.todo-content {
+    flex: 1;
+}
+
+.todo-content h3 {
+    color: #d6336c;
+    margin-bottom: 5px;
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.todo-content p {
+    color: #c94b7e;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.todo-actions {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.checkbox {
+    width: 22px;
+    height: 22px;
+    cursor: pointer;
+    accent-color: #ff3d7f;
+}
+
+.delete-btn {
+    background: linear-gradient(135deg, #ff4757 0%, #e84118 100%);
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-weight: 700;
+    font-size: 14px;
+    box-shadow: 0 4px 10px rgba(232, 65, 24, 0.3);
+}
+
+.delete-btn:hover {
+    background: linear-gradient(135deg, #e84118 0%, #c23616 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(232, 65, 24, 0.4);
+}
+
+.empty-state {
+    text-align: center;
+    padding: 50px 20px;
+    color: #ff6b9d;
+}
+
+.empty-state svg {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 20px;
+    opacity: 0.6;
+    stroke: #ff6b9d;
+}
+
+.empty-state p {
+    font-size: 18px;
+    font-weight: 600;
+    color: #c94b7e;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 1.5em;
+    }
+
+    .filter-container {
+        flex-direction: column;
+    }
+
+    .todo-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .todo-actions {
+        margin-top: 10px;
+        width: 100%;
+        justify-content: flex-end;
+    }
+}

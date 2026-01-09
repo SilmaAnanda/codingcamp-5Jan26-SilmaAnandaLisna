@@ -1,0 +1,52 @@
+ <!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplikasi Daftar Tugas</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📝 Daftar Tugas Saya</h1>
+        
+        <!-- Form Input -->
+        <div class="form-container">
+            <form id="todoForm">
+                <div class="form-group">
+                    <label for="taskInput">Nama Tugas *</label>
+                    <input type="text" id="taskInput" placeholder="Masukkan tugas Anda...">
+                    <span class="error-message" id="taskError">Nama tugas tidak boleh kosong!</span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="dateInput">Tanggal Deadline *</label>
+                    <input type="date" id="dateInput">
+                    <span class="error-message" id="dateError">Tanggal tidak boleh kosong!</span>
+                </div>
+                
+                <button type="submit" class="btn">Tambah Tugas</button>
+            </form>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">Semua</button>
+            <button class="filter-btn" data-filter="active">Aktif</button>
+            <button class="filter-btn" data-filter="completed">Selesai</button>
+        </div>
+
+        <!-- Todo List -->
+        <ul class="todo-list" id="todoList">
+            <div class="empty-state">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path>
+                </svg>
+                <p>Belum ada tugas. Mulai tambahkan tugas Anda!</p>
+            </div>
+        </ul>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
